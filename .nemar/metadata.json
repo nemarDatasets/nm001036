@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Konrad Ciecierski": {
+      "orcid": "0000-0003-2471-3016",
+      "affiliations": [
+        {
+          "name": "NASK Instytut Badawczy"
+        }
+      ]
+    },
+    "Tomasz Mandat": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/tr93krswn2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neunet.2023.11.021",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001036",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001036",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "RAW Deep Brain Stmulation Recordings",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "3.86 GB (3113 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Raw intracranial microelectrode recordings acquired during deep brain stimulation (DBS) procedures, converted to BIDS iEEG format. The recordings were used to develop a residual neural network with temporal attention for classifying DBS microelectrode recordings. The data derive from a Mendeley Data deposit and are released under a CC-BY-NC-4.0 license.",
+  "keywords": [
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "microelectrode recordings"
+    },
+    {
+      "term": "neural network classification"
+    },
+    {
+      "term": "intraoperative recordings"
+    }
+  ],
+  "source_hash": "d452ae5ffa82d5258b9080dda95311883967e8a8242fa76194511545730ac4ce"
+}
