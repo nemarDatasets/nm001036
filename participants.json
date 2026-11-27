@@ -1,0 +1,11 @@
+{
+  "group": {
+    "Description": "Clinical cohort diagnosis and surgical procedure"
+  },
+  "hemispheres": {
+    "Description": "Recorded brain hemisphere(s) during DBS surgery (left, right)"
+  },
+  "n_runs": {
+    "Description": "Number of microelectrode recording depth runs converted"
+  }
+}

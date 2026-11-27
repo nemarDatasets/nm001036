@@ -1,0 +1,26 @@
+{
+  "Name": "RAW Deep Brain Stmulation Recordings",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Konrad Ciecierski",
+    "Tomasz Mandat"
+  ],
+  "HowToAcknowledge": "Cite Ciecierski K, Mandat T (2023). Classification of DBS microelectrode recordings using a residual neural network with attention in the temporal domain. Neural Networks, doi:10.1016/j.neunet.2023.11.021, and Mendeley Data doi:10.17632/tr93krswn2.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/tr93krswn2",
+    "https://data.mendeley.com/datasets/tr93krswn2",
+    "https://doi.org/10.1016/j.neunet.2023.11.021"
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "All medical data were gathered with the written permission of the bioethics committee. Informed consent was obtained from all subjects before undergoing the DBS procedure. (elsevier_xml:10.1016/j.neunet.2023.11.021)"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/tr93krswn2",
+      "DOI": "doi:10.17632/tr93krswn2"
+    }
+  ]
+}

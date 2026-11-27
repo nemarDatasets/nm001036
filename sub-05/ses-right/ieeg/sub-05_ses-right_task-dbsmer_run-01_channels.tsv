@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+Lateral	DBS	uV	n/a	n/a	24000	good	n/a

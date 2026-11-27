@@ -1,0 +1,13 @@
+# RAW Deep Brain Stmulation Recordings
+
+BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC-BY-NC-4.0**.
+
+## Source & Attribution
+
+- **Source URL:** https://data.mendeley.com/datasets/tr93krswn2
+- **Source DOI:** 10.17632/tr93krswn2
+- **License:** CC-BY-NC-4.0
+
+## Ethics Approval
+
+> All medical data were gathered with the written permission of the bioethics committee. Informed consent was obtained from all subjects before undergoing the DBS procedure. (elsevier_xml:10.1016/j.neunet.2023.11.021)

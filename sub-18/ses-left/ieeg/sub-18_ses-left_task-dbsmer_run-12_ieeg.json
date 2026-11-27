@@ -1,0 +1,14 @@
+{
+  "TaskName": "dbsmer",
+  "SamplingFrequency": 24000.0,
+  "PowerLineFrequency": 50.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "n/a",
+  "RecordingDuration": 8.484,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 3,
+  "MiscChannelCount": 0
+}
