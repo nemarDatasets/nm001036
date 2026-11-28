@@ -1,2 +1,5 @@
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-NC-4.0, verified ethics, privacy-sanitized).
+  - 2026-11-28: License corrected to the exact upstream license CC-BY-NC-3.0 (was CC-BY-NC-4.0).
+  - README: documented the measured overlap with NEMAR nm000486 (1,618 of 4,650 recordings sample-identical).
+  - 2026-11-28: README rewritten from the source record; value bound of +/-250 and unit provenance documented.
