@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "RAW Deep Brain Stmulation Recordings",
+  "description": "Intra-operative microelectrode recordings (MER) acquired during 46 deep brain stimulation surgeries for Parkinson's disease. The release contains 4650 recordings sampled at 24 kHz (about 10 s each), with simultaneous trajectories at each depth for left and right hemispheres. Each recording is labelled according to whether it was recorded within the subthalamic nucleus.",
+  "license": "CC-BY-NC-3.0",
+  "dataset_type": "raw",
   "authors": {
     "Konrad Ciecierski": {
       "orcid": "0000-0003-2471-3016",
@@ -10,8 +14,40 @@
         }
       ]
     },
-    "Tomasz Mandat": {}
+    "Tomasz Mandat": {
+      "orcid": "0000-0003-3480-0412",
+      "affiliations": [
+        {
+          "name": "The Maria Sklodowska-Curie National Research Institute of Oncology",
+          "identifier": "https://ror.org/04qcjsm24",
+          "scheme": "ROR"
+        }
+      ]
+    }
   },
+  "keywords": [
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+    },
+    {
+      "term": "microelectrode recording"
+    },
+    {
+      "term": "intra-operative electrophysiology"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/tr93krswn2",
@@ -21,7 +57,7 @@
     {
       "identifier": "10.1016/j.neunet.2023.11.021",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001036",
@@ -32,16 +68,18 @@
       "identifier": "https://nemar.org/dataset/nm001036",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/h9tbvgjgjv",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "RAW Deep Brain Stmulation Recordings",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "3.86 GB (3113 files)"
   ],
@@ -53,25 +91,6 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw intracranial microelectrode recordings acquired during deep brain stimulation (DBS) procedures, converted to BIDS iEEG format. The recordings were used to develop a residual neural network with temporal attention for classifying DBS microelectrode recordings. The data derive from a Mendeley Data deposit and are released under a CC-BY-NC-4.0 license.",
-  "keywords": [
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "microelectrode recordings"
-    },
-    {
-      "term": "neural network classification"
-    },
-    {
-      "term": "intraoperative recordings"
-    }
-  ],
-  "source_hash": "d452ae5ffa82d5258b9080dda95311883967e8a8242fa76194511545730ac4ce"
+  "methods_description": "Microelectrode trajectories were recorded simultaneously at a given depth (up to a few channels) at 24 kHz, about 10 s per recording, during DBS surgery. Original npz rows were converted to BrainVision format, with trailing zero padding dropped. No filtering, re-referencing or resampling was applied.",
+  "source_hash": "14f501d44d4ce24c3d546e35ed2bb469ff41f7d7813ba3a5cc207486a58a28bd"
 }
