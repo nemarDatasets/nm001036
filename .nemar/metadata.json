@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "RAW Deep Brain Stmulation Recordings",
-  "description": "Intra-operative microelectrode recordings (MER) acquired during 46 deep brain stimulation surgeries for Parkinson's disease. The release contains 4650 recordings sampled at 24 kHz (about 10 s each), with simultaneous trajectories at each depth for left and right hemispheres. Each recording is labelled according to whether it was recorded within the subthalamic nucleus.",
+  "description": "Intra-operative microelectrode recordings (MER) acquired during 46 deep brain stimulation surgeries in patients with Parkinson's disease. The dataset contains 4650 recordings sampled at 24 kHz, about 10 s each, from both hemispheres, with simultaneously recorded trajectories at each depth. Each recording carries a class label indicating whether it was recorded within the subthalamic nucleus.",
+  "methods_description": "Microelectrode recordings were acquired intra-operatively during DBS surgery at 24 kHz, about 10 s per recording, with up to a few channels recorded simultaneously at each depth in the left and right hemispheres. The source npz rows were converted to BrainVision format with trailing zero padding removed; no filtering, re-referencing or resampling was applied.",
   "license": "CC-BY-NC-3.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,10 +43,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "microelectrode recording"
+      "term": "microelectrode recordings"
     },
     {
-      "term": "intra-operative electrophysiology"
+      "term": "intraoperative electrophysiology"
     }
   ],
   "related_identifiers": [
@@ -86,11 +87,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Microelectrode trajectories were recorded simultaneously at a given depth (up to a few channels) at 24 kHz, about 10 s per recording, during DBS surgery. Original npz rows were converted to BrainVision format, with trailing zero padding dropped. No filtering, re-referencing or resampling was applied.",
-  "source_hash": "14f501d44d4ce24c3d546e35ed2bb469ff41f7d7813ba3a5cc207486a58a28bd"
+  "source_hash": "bc366de9f93b97cf53c8dbfa27701007fa6ca8eca1c360bed5d0d39937180caf"
 }
